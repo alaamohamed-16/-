@@ -1,0 +1,129 @@
+body {
+    background: linear-gradient(135deg, #fff0f5, #ffe4ec);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.main-card {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(200, 100, 140, 0.15);
+    max-width: 900px;
+    margin: auto;
+}
+
+h1 {
+    color: #c04d7d;
+    font-weight: bold;
+}
+
+.subtitle {
+    color: #a56b83;
+}
+
+.form-section,
+.result-section,
+.committee-section {
+    background-color: #fff7fa;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #f5c8d9;
+}
+
+.section-title {
+    color: #bd527f;
+    font-weight: bold;
+}
+
+
+.form-label {
+    color: #85445f;
+    font-weight: bold;
+}
+
+.form-control {
+    border: 1px solid #e9b5ca;
+    border-radius: 10px;
+    padding: 11px;
+}
+
+.form-control:focus {
+    border-color: #d66b99;
+    box-shadow: 0 0 5px rgba(214, 107, 153, 0.3);
+}
+
+
+.add-btn {
+    background-color: #d96e9b;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.add-btn:hover {
+    background-color: #bd527f;
+    color: white;
+}
+
+.mercy-btn {
+    background-color: #ad789f;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.mercy-btn:hover {
+    background-color: #906184;
+    color: white;
+}
+
+.student-item {
+    background-color: #ffffff;
+    border: 1px solid #f0c5d7;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    color: #85445f;
+}
+
+.empty-message {
+    color: #aa8294;
+    text-align: center;
+    padding: 10px;
+}
+
+.report-card {
+    background-color: #fce5ef;
+    border: 1px solid #e8b2c9;
+    border-radius: 12px;
+    padding: 20px;
+    color: #713c57;
+}
+
+.report-card h5 {
+    color: #b64f7c;
+    font-weight: bold;
+}
+
+.report-card li {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 576px) {
+    .main-card {
+        padding: 18px;
+    }
+
+    .form-section,
+    .result-section,
+    .committee-section {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
